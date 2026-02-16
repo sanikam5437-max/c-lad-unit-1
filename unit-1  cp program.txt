@@ -1,0 +1,679 @@
+P1a.c  C program for receiving an input from the user at runtime and printing it
+#include <stdio.h>
+int main() {
+    int number;
+    printf("enter the value of integer");
+    scanf("%d\n",&number);
+    printf("You entered: %d\n", number);
+    return 0;
+
+}
+output:enter the value of integer 5
+    You entered: 5
+
+
+
+
+P1b.c// C Program for output statement (printf)
+#include<stdio.h>
+int main()
+{
+int a=10;
+printf(“Value of a=%d”,a);
+return 0;
+}
+Output:
+     Value of a = 10
+
+
+
+
+
+P2a.c // C program to display different data types
+#include <stdio.h>
+int main() {
+    int integer_value = 42;
+    short short_integer = 123;
+    long long_integer = 1234567890;
+    unsigned int unsigned_integer = 100;
+    float float_value = 3.14;
+    double double_value = 123.456789;
+    long double long_double_value = 1.234567890123456789;
+    char character_value = 'A';
+    _Bool boolean_value = 1;
+    printf("Integer value: %d\n", integer_value);
+    printf("Short integer value: %hd\n", short_integer);
+    printf("Long integer value: %ld\n", long_integer);
+    printf("Unsigned integer value: %u\n", unsigned_integer);
+
+    printf("Float value: %f\n", float_value);
+    printf("Double value: %lf\n", double_value);
+    printf("Long double value: %Lf\n", long_dou…
+
+
+
+P2b.c //C program for Input and Display Various Data Types
+#include <stdio.h>
+
+int main() {
+    int integer_value;
+    float float_value;
+    double double_value;
+    char character_value;
+    char string_value[50];
+    printf("Enter an integer: ");
+    scanf("%d", &integer_value);
+    printf("Enter a floating-point number (float): ");
+    scanf("%f", &float_value);
+     printf("Enter a double-precision floating-point number (double): ");
+    scanf("%lf", &double_value);
+    printf("Enter a character: ");
+    scanf(" %c", &character_value);
+     printf("Enter a string: ");
+    scanf("%s", string_value);
+     printf("\n--- Displaying Entered Values ---\n");
+    printf("Integer: %d\n", integer_value);
+    printf("Float: %f\n", float_value);
+    printf("Double: %lf\n…
+
+
+P2c.c//  C Program to Print Size of Each Data Type
+#include <stdio.h>
+
+int main() {
+ printf("Size of char: %zu byte(s)\n", sizeof(char));
+    printf("Size of short: %zu byte(s)\n", sizeof(short));
+    printf("Size of int: %zu byte(s)\n", sizeof(int));
+    printf("Size of long: %zu byte(s)\n", sizeof(long));
+    printf("Size of long long: %zu byte(s)\n", sizeof(long long));
+    printf("Size of float: %zu byte(s)\n", sizeof(float));
+    printf("Size of double: %zu byte(s)\n", sizeof(double));
+    printf("Size of long double: %zu byte(s)\n", sizeof(long double));
+
+    return 0;
+
+}
+output:Size of char: 1 byte(s)
+Size of short: 2 byte(s)
+Size of int: 4 byte(s)
+Size of long: 8 byte(s)
+Size of long long: 8 byte(s)
+Size of float: 4 byte(s)
+Size of double: 8 byte(s)
+Size of long double: 16 byte(s)
+
+
+P3a.c C Program to Perform Arithmetic Operation
+#include <stdio.h>
+
+int main() {
+    int num1, num2, sum;
+
+    printf("Enter the first number: ");
+    scanf("%d", &num1);
+
+    printf("Enter the second number: ");
+    scanf("%d", &num2);
+ 
+    sum = num1 + num2;
+
+    printf("The sum of %d and %d is: %d\n", num1, num2, sum);
+
+    return 0;
+
+}
+output:Enter the first number: 10
+Enter the second number: 20
+    The sum of 10 and 20 is: 30
+
+
+
+P3b.c//  C Program for swapping of two numbers
+#include <stdio.h>
+
+int main() {
+     int num1, num2, temp;
+
+    printf("Enter first number: ");
+    scanf("%d", &num1);
+    printf("Enter second number: ");
+    scanf("%d", &num2);
+
+    printf("Before swapping: num1 = %d, num2 = %d\n", num1, num2);
+    temp = num1;
+    num1 = num2;
+    num2 = temp;
+
+    printf("After swapping: num1 = %d, num2 = %d\n", num1, num2);
+
+
+    return 0;
+
+}
+output:Enter first number: 10
+Enter second number: 20
+     Before swapping: num1 = 10, num2 = 20
+After swapping: num1 = 20, num2 = 10
+
+
+
+
+
+P3c.c C program for increment/decrement operator
+#include <stdio.h>
+
+int main() {
+    int a = 5;
+    int b = 5;
+    int c = 5;
+    int d = 5;
+    printf(" Increment Operators\n");
+    printf("Original 'a': %d\n", a);
+    int  preincrementresult = ++a;
+    printf("After pre increment (++a): a = %d, result = %d\n", a, preincrementresult);
+    printf("Original 'b': %d\n", b);
+    int postincrementresult = b++;
+    printf("After post increment (b++): b = %d, result = %d\n", b, postincrementresult);
+    printf("\n--- Decrement Operators ---\n");
+    printf("Original 'c': %d\n", c);
+    int predecrementresult = --c;
+    printf("After pre decrement (--c): c = %d, result = %d\n", c, predecrementresult);
+    printf("Original 'd': %d\n", d);
+    int postdecrementresult = d--;
+    printf("After post decrement (d--): d = %d, result = %d\n", d, postdecrementresult);
+
+    return 0;
+}
+    output:Increment Operators
+Original 'a': 5
+After pre increment (++a): a = 6, result = 6
+Original 'b': 5
+After post increment (b++): b = 6, result = 5
+Original 'c': 5
+After pre decrement (--c): c = 4, result = 4
+Original 'd': 5
+After post decrement (d--): d = 4, result = 5
+
+
+
+
+P3d.c// c program for relational operator
+#include <stdio.h>
+
+int main() {
+    int a = 10;
+    int b = 20;
+
+    printf("Value of a: %d\n", a);
+    printf("Value of b: %d\n\n", b);
+ 
+    printf("a == b: %d\n", a == b);
+    printf("a != b: %d\n", a != b);
+    printf("a > b: %d\n", a > b);
+    printf("a < b: %d\n", a < b);
+    printf("a >= b: %d\n", a >= b);
+    printf("a <= b: %d\n", a <= b);
+    if (a < b)
+        printf("\n'a' is less than 'b'.\n");
+     else
+        printf("\n'a' is not less than 'b'.\n");
+
+    return 0;
+
+}
+output:Value of a: 10
+Value of b: 20
+
+a == b: 0
+a != b: 1
+a > b: 0
+a < b: 1
+a >= b: 0
+a <= b: 1
+
+'a' is less than 'b'.
+
+
+
+
+P3e.c// c program for logical operator
+#include <stdio.h>
+
+int main() {
+    int a = 10;
+    int b = 5;
+    int c = 12;
+    int d = 7;
+    if (a > b && c > d)
+        printf("Logical AND: Both conditions (a > b and c > d) are true.\n");
+     else
+        printf("Logical AND: At least one condition is false.\n");
+ 
+    if (a > c || b < d)
+        printf("Logical OR: At least one condition (a > c or b < d) is true.\n");
+     else
+        printf("Logical OR: Both conditions are false.\n");
+
+     if (!(a < b))
+        printf("Logical NOT: The condition (a < b) is false, so !(a < b) is true.\n");
+      else
+        printf("Logical NOT: The condition (a < b) is true, so !(a < b) is false.\n");
+ 
+         if ((a > b && c < d) || !(a == b))
+        printf("Combined Logical Operators: The complex condition is true.\n");
+     else
+        printf("Combined Logical Operators: The complex condition is false.\n");
+ 
+    return 0;
+
+}
+output:Logical AND: Both conditions (a > b and c > d) are true.
+Logical OR: At least one condition (a > c or b < d) is true.
+Logical NOT: The condition (a < b) is false, so !(a < b) is true.
+Combined Logical Operators: The complex condition is true.
+
+
+
+
+
+
+P3f.c// c program for conditional operator
+#include <stdio.h>
+
+int main() {
+  int number = 3;
+
+  if (number % 2 == 0)
+    printf("Even Number");
+ 
+  else
+    printf("Odd Number");
+ 
+  return 0;
+
+}
+output:Odd Number
+
+
+
+P3g.c//c program for comma operator
+#include <stdio.h>
+
+int main() {
+    int x;
+    x = (5 + 3, 10 + 2, 100);
+    printf("Value of x after (5 + 3, 10 + 2, 100): %d\n", x);
+    return 0 ;
+
+}
+output:Value of x after (5 + 3, 10 + 2, 100): 100
+
+
+
+
+P4a.c//C Program to check positive number
+#include <stdio.h>
+
+int main() {
+    int number;
+
+    printf("Enter a number: ");
+    scanf("%d", &number);
+ 
+    if (number > 0) {
+        printf("%d is a positive number.\n", number);
+    } else if (number < 0) {
+        printf("%d is a negative number.\n", number);
+    } else {
+        printf("The number is zero.\n");
+    }
+
+    return 0;
+
+}
+output:Enter a number: 15
+    15 is a positive number.
+
+
+
+
+P4b.c// c program for to check voting eligibility
+#include <stdio.h>
+
+int main() {
+    int age;
+     printf("Enter your age: ");
+     scanf("%d", &age);
+     if (age >= 18) {
+        printf("You are eligible to vote.\n");
+    } else {
+        printf("You are not eligible to vote.\n");
+}
+    return 0;
+
+}
+output:Enter your age: 20
+    You are eligible to vote.
+
+
+
+P4c.c// c program to find the largest of three numbers
+#include <stdio.h>
+int main() {
+    int num1, num2, num3;
+    printf("Enter three integers: ");
+    scanf("%d %d %d", &num1, &num2, &num3);
+    if (num1 >= num2 && num1 >= num3)
+        printf("The largest number is: %d\n", num1);
+    else if (num2 >= num1 && num2 >= num3)
+        printf("The largest number is: %d\n", num2);
+    else
+        printf("The largest number is: %d\n", num3);
+    return 0;
+
+}
+output:Enter three integers: 10 25 15
+    The largest number is: 25
+
+
+
+
+P4d.c// c program for Nested if: positive of two numbers
+#include <stdio.h>
+int main() {
+    int num1, num2;
+
+    printf("Enter the first number: ");
+    scanf("%d", &num1);
+
+    printf("Enter the second number: ");
+    scanf("%d", &num2);
+     if (num1 > 0)
+ 
+     if (num2 > 0)
+     printf("Both numbers (%d and %d) are positive.\n", num1, num2);
+     else
+    printf("The first number (%d) is positive, but the second number (%d) is not.\n", num1, num2);
+ 
+    else
+    printf("The first number (%d) is not positive.\n", num1);
+ 
+
+    return 0;
+
+}
+output:Enter the first number: 10
+Enter the second number: 20
+    Both numbers (10 and 20) are positive.
+
+
+
+
+P4e.c//  C Program- Calculator using switch case:
+#include <stdio.h>
+
+int main() {
+ double num1, num2;
+    char operator;
+
+    printf("Enter first number: ");
+    scanf("%lf", &num1);
+    printf("Enter second number: ");
+    scanf("%lf", &num2);
+    printf("Enter the operator (+, -, *, /): ");
+    scanf(" %c", &operator);
+    switch(operator) {
+        case '+':
+            printf("%.2lf + %.2lf = %.2lf\n", num1, num2, num1 + num2);
+            break;
+        case '-':
+            printf("%.2lf - %.2lf = %.2lf\n", num1, num2, num1 - num2);
+            break;
+        case '*':
+            printf("%.2lf * %.2lf = %.2lf\n", num1, num2, num1 * num2);
+            break;
+        case '/':
+            if(num2 != 0.0)
+                printf("%.2lf / %.2lf = %.2lf\n", num1, num2, num1 / num2);
+            else
+                printf("Division by zero error!\n");
+            break;
+        default:
+            printf("Invalid operator!\n");
+    }
+    return 0;
+
+}
+output:Enter first number: 12
+Enter second number: 8
+Enter the operator (+, -, *, /): +
+12.00 + 8.00 = 20.00
+
+
+
+P4f.c// c  Program to calculate the sum of first n natural numbers-for loop
+#include <stdio.h>
+
+int main() {
+int n, sum = 0;
+    printf("Enter a positive integer: ");
+    scanf("%d", &n);
+    if (n <= 0) {
+        printf("Please enter a positive integer.\n");
+        return 1;
+    }
+    for (int i = 1; i <= n; i++) {
+        sum += i;
+    }
+    printf("Sum of the first %d natural numbers is: %d\n", n, sum);
+
+    return 0;
+
+}
+output:Enter a positive integer: 5
+    Sum of the first 5 natural numbers is: 15
+
+
+
+
+
+P4g.c// Program to calculate the sum of first n natural numbers- while loop
+#include <stdio.h>
+
+int main() {
+    int n, i = 1, sum = 0;
+    printf("Enter a positive integer: ");
+    scanf("%d", &n);
+    while (i <= n) {
+        sum = sum + i;
+        i++;
+    }
+    printf("Sum of the first %d natural numbers is: %d\n", n, sum);
+
+    return 0;
+}
+output:Enter a positive integer: 5
+Sum of the first 5 natural numbers is: 15
+
+
+
+
+
+P4h.c// c Program to calculate the sum of first n natural -do-while loop
+#include <stdio.h>
+
+int main() {
+    int n, sum = 0, i = 1;
+    printf("Enter a positive integer (n): ");
+    scanf("%d", &n);
+    if (n <= 0) {
+        printf("Please enter a positive integer.\n");
+    } else {
+ 
+        do {
+            sum += i;
+            i++;
+        } while (i <= n);
+
+        printf("The sum of the first %d natural numbers is: %d\n", n, sum);
+    }
+
+    return 0;
+
+}
+output:Enter a positive integer (n): -3
+    Please enter a positive integer.
+
+
+
+
+
+
+
+
+
+
+
+P5.c c Program to perform all Arithmetic Operations ( + , - , * , / )
+#include <stdio.h>
+int main()
+{
+    int a, b;
+    printf("Enter two numbers: ");
+    scanf("%d %d", &a, &b);
+    printf("Addition = %d\n", a + b);
+    printf("Subtraction = %d\n", a - b);
+    printf("Multiplication = %d\n", a * b);
+    printf("Division = %d\n", a / b);
+    return 0;
+}
+Output:
+Enter two numbers: 10 5
+Addition = 15
+Subtraction = 5
+Multiplication = 50
+Division = 2
+
+
+P6.c c program Number Comparison (find biggest number)
+#include <stdio.h>
+int main()
+{
+    int a, b;
+    printf("Enter two numbers: ");
+    scanf("%d %d", &a, &b);
+    if(a > b)
+        printf("%d is greater\n", a);
+    else
+        printf("%d is greater\n", b);
+    return 0;
+}
+Output:
+Enter two numbers: 40 25
+40 is greater
+ 
+
+
+
+P7.c //c program to calculate the Even or odd check
+#include <stdio.h>
+int main()
+{
+    int n;
+    printf("Enter a number: ");
+    scanf("%d", &n);
+    if(n % 2 == 0)
+        printf("%d is even\n", n);
+    else
+        printf("%d is odd\n", n);
+    return 0;
+}
+Output:
+Enter a number: 11
+11 is odd
+
+
+
+
+P8.c //c program for Factorial of a Number
+#include <stdio.h>
+int main()
+{
+    int n, i;
+    int fact = 1;
+    printf("Enter a number: ");
+    scanf("%d", &n);
+    for(i = 1; i <= n; i++)
+        fact *= i;
+    printf("Factorial = %llu\n", fact);
+    return 0;
+}
+Output:
+Enter a number: 5
+Factorial = 120
+
+
+
+
+
+ P9.c//C Program to Compute Student Grade based on total marks and display
+result (Pass/Fail). */
+#include <stdio.h>
+int main()
+{
+    float m1, m2, m3, total, average;
+    char grade;
+    printf("Enter marks for three subjects (out of 100): ");
+    scanf("%f %f %f", &m1, &m2, &m3);
+    total = m1 + m2 + m3;
+    average = total / 3;
+    printf("\nTotal Marks = %.2f", total);
+    printf("\nAverage Marks = %.2f", average);
+       if (average >= 90)
+        grade = 'A';
+    else if (average >= 80)
+        grade = 'B';
+    else if (average >= 70)
+        grade = 'C';
+    else if (average >= 60)
+        grade = 'D';
+    else if (average >= 50)
+        grade = 'E';
+    else
+        grade = 'F';
+    printf("\nGrade = %c\n", grade);
+    return 0;
+}
+Output:
+Enter marks for three subjects (out of 100): 85 78 92
+Total Marks = 255.00
+Average Marks = 85.00
+Grade = B
+
+
+
+
+
+P10.c //c program for multiplication table
+#include <stdio.h>
+int main()
+{
+    int n, i;
+    printf("Enter a number: ");
+    scanf("%d", &n);
+    for(i = 1; i <= 10; i++)
+        printf("%d x %d = %d\n", n, i, n * i);
+return 0;
+}
+Output:
+Enter a number: 5
+5 x 1 = 5
+5 x 2 = 10
+5 x 3 = 15
+5 x 4 = 20
+5 x 5 = 25
+5 x 6 = 30
+5 x 7 = 35
+5 x 8 = 40
+5 x 9 = 45
+5 x 10 = 50
